@@ -1,11 +1,11 @@
 # Installing Docker
 
-- [Windows]()
-- [Linux]()
-- [macOS]()
+- <a href="#id-windows">Windows</a>
+- <a href="#id-linux">Linux</a>
+- <a href="#id-macos">macOS</a>
 
-## Windows
+## Windows <a id="id-windows">
 
-## Linux
+## Linux <a id="id-linux">
 
-## macOS
+## macOS <a id="id-macos">
