@@ -5,7 +5,7 @@
 
 ## Helpful guides
 
-- Installing [Docker]()
+- Installing [Docker](https://github.com/CDCgov/dibbs-product-demos/wiki/Install-Docker)
   - [Windows]()
   - [Linux]()
   - [macOS]()
